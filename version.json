@@ -1,6 +1,6 @@
 {
-  "latestVersionCode": 9,
-  "latestVersionName": "1.7",
-  "apkUrl": "https://github.com/Bryndis-git/Muslim-KRZ/releases/download/1.7/Muslim.by.KRZ.v01-7.apk",
-  "releaseNotes": "optimasi sumber quran, font, dan tajwid, perbaikan tampilan quran fullscreen, penambahan icon, re-styling dark theme, perbaikan sinkronisasi kalender."
+  "latestVersionCode": 10,
+  "latestVersionName": "1.8",
+  "apkUrl": "https://github.com/Bryndis-git/Muslim-KRZ/releases/download/1.8/Muslim.by.KRZ.v01-8.apk",
+  "releaseNotes": "first APK Audit, optimasi weight, optimasi full screen."
 }
