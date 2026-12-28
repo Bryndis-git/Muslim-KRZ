@@ -1,6 +1,6 @@
 {
-  "latestVersionCode": 10,
-  "latestVersionName": "1.8",
-  "apkUrl": "https://github.com/Bryndis-git/Muslim-KRZ/releases/download/1.8/Muslim.by.KRZ.v01-8.apk",
-  "releaseNotes": "first APK Audit, optimasi weight, optimasi full screen."
+  "latestVersionCode": 11,
+  "latestVersionName": "1.9",
+  "apkUrl": "https://github.com/Bryndis-git/Muslim-KRZ/releases/download/1.9/Muslim.by.KRZ.v01-9.apk",
+  "releaseNotes": "optimalisasi, ketuk tahan = terakhir di baca, ketuk cepat 2x = bookmark"
 }
